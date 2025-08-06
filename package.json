@@ -1,0 +1,34 @@
+{
+  "name": "express_template",
+  "version": "1.0.0",
+  "description": "this is a template for express app",
+  "keywords": [
+    "template"
+  ],
+  "homepage": "https://github.com/Abebeana/express_template#readme",
+  "bugs": {
+    "url": "https://github.com/Abebeana/express_template/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abebeana/express_template.git"
+  },
+  "license": "ISC",
+  "author": "Abebe",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "jest",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "eslint": "^9.32.0",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.3"
+  }
+}
